@@ -2,7 +2,7 @@
 - DevOps Engineer
 - Oracle Database & OCI expert
 - APEX Developer
-- Experienced Perl/Java Developer
+- Experienced Perl/Java/Python Developer
 - 📫 How to reach me: send an email to vicmaq@gmail.com
 
 <!---
